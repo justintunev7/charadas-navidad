@@ -19,7 +19,7 @@ HF_HOME=$G/.hf HF_HUB_OFFLINE=1 $G/verify/.venv/bin/python tools/music/finalize.
 
 ## Swap a take after listening
 
-Set `PICKS` in `finalize.py`, e.g. `PICKS = {"menu": 3}`, and run `finalize.py` again. The raw takes must exist (regenerate them first; the same seeds give the same takes).
+Set `PICKS` in `finalize.py`, e.g. `PICKS = {"menu": 3}`, and run `finalize.py` again. The raw takes were deleted after the first build, so regenerate them first. Same seed and settings should give the same take, but this is not verified on Apple MPS; listen again after regenerating.
 
 ## Pick rule
 
