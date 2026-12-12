@@ -3,13 +3,13 @@
     "file": "audio/menu.mp3",
     "loop": true,
     "gain": 0.7,
-    "loopSeconds": 38.3927
+    "loopSeconds": 38.3972
   },
   "juego": {
     "file": "audio/juego.mp3",
     "loop": true,
     "gain": 0.35,
-    "loopSeconds": 27.4318
+    "loopSeconds": 27.4268
   },
   "fiesta": {
     "file": "audio/fiesta.mp3",

@@ -1,0 +1,128 @@
+{
+ "charadas_xl_menu_s1": {
+  "tempo_ratio": 1.0001,
+  "whisper": {
+   "text": "Música Música",
+   "lang": "es",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.015,
+   "Speech": 0.064,
+   "Music": 0.83
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_menu_s2": {
+  "tempo_ratio": 1.0001,
+  "whisper": {
+   "text": "Субтитры создавал DimaTorzok Субтитры подогнал «Симон»",
+   "lang": "ru",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.009,
+   "Speech": 0.145,
+   "Music": 0.84
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_menu_s3": {
+  "tempo_ratio": 1.0001,
+  "whisper": {
+   "text": "Thank you. Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.008,
+   "Speech": 0.174,
+   "Music": 0.581
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_juego_s1": {
+  "tempo_ratio": 1.0,
+  "whisper": {
+   "text": "Thank you. Den thumbs up 1040yeah Vic witnesses đó meets ridiculous",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.003,
+   "Speech": 0.155,
+   "Music": 0.817
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_juego_s2": {
+  "tempo_ratio": 1.0001,
+  "whisper": {
+   "text": "Six Candace Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.003,
+   "Speech": 0.005,
+   "Music": 0.585
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_juego_s3": {
+  "tempo_ratio": 1.0,
+  "whisper": {
+   "text": "Thank you. Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.003,
+   "Speech": 0.006,
+   "Music": 0.249
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_fiesta_s1": {
+  "tempo_ratio": 0.9999,
+  "whisper": {
+   "text": "Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.006,
+   "Speech": 0.012,
+   "Music": 0.423
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_fiesta_s2": {
+  "tempo_ratio": 0.9997,
+  "whisper": {
+   "text": "resent Tiger",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.006,
+   "Speech": 0.018,
+   "Music": 0.317
+  },
+  "clip_samples": 0
+ },
+ "charadas_xl_fiesta_s3": {
+  "tempo_ratio": 1.0003,
+  "whisper": {
+   "text": "!",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.005,
+   "Speech": 0.01,
+   "Music": 0.583
+  },
+  "clip_samples": 0
+ }
+}
