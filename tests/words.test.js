@@ -10,7 +10,7 @@ test('normalize strips accents, punctuation, case, extra spaces', () => {
 
 test('categories are in the planned order', () => {
   assert.deepEqual(CATEGORIES.map((c) => c.id),
-    ['nacimiento', 'tradiciones', 'comida', 'villancicos', 'personajes', 'acciones']);
+    ['nacimiento', 'comida', 'villancicos', 'personajes', 'acciones']);
 });
 
 for (const c of CATEGORIES) {

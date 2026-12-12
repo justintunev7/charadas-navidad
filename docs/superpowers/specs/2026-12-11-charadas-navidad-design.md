@@ -90,7 +90,6 @@ Mode choice: devices with `(pointer: coarse)` try tilt mode. Others use button m
 | id | Name | Emoji | Content |
 |---|---|---|---|
 | nacimiento | El Nacimiento | ⭐ | Biblical Christmas: people, places, objects, events from Luke 1–2 and Matthew 1–2 |
-| tradiciones | Tradiciones | 🕯️ | December customs; Colombian ones included |
 | comida | Comida navideña | 🍮 | Christmas food and drinks |
 | villancicos | Villancicos y canciones | 🎶 | Well-known carols and December songs |
 | personajes | Personajes y objetos | 🎅 | Secular Christmas characters and things |
@@ -99,7 +98,6 @@ Mode choice: devices with `(pointer: coarse)` try tilt mode. Others use button m
 
 Samples (final lists in `js/words.js`, reviewed by the owner after the build):
 - nacimiento: María, José, el Niño Jesús, Belén, el pesebre, el ángel Gabriel, los pastores, los Reyes Magos, la estrella de Belén, oro, incienso y mirra, el rey Herodes, "no hay lugar en el mesón", la huida a Egipto, Isabel, Emanuel.
-- tradiciones: la novena de aguinaldos, el Día de las Velitas, el árbol de Navidad, el alumbrado, el amigo secreto, quemar el año viejo, las doce uvas, la Nochebuena, el Día de los Inocentes.
 - comida: natilla, buñuelos, hojuelas, tamales, lechona, pernil, pavo, ponche, galletas de jengibre, sabajón, arroz con leche, chocolate caliente.
 - villancicos: Noche de paz, Los peces en el río, El burrito sabanero, Campana sobre campana, El tamborilero, Feliz Navidad, Tutaina, A la nanita nana, Faltan cinco pa' las doce, El año viejo.
 - personajes: Papá Noel, Rodolfo el reno, un duende, el Grinch, un muñeco de nieve, el trineo, un bastón de caramelo, una bota navideña, el muérdago, una esfera.

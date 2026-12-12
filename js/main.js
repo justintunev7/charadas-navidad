@@ -104,7 +104,6 @@ function buildSnow() {
 
 const CARD_STYLE = {
   nacimiento: { c: '#ffc93c', lid: '#e8a91c', rib: '#e3263b', icon: '#a3122a' },
-  tradiciones: { c: '#e3263b', lid: '#c41a30', rib: '#fffaf0', icon: '#e3263b' },
   comida: { c: '#a3122a', lid: '#850c21', rib: '#ffc93c', icon: '#a3122a' },
   villancicos: { c: '#1fa463', lid: '#168a52', rib: '#fffaf0', icon: '#137a47' },
   personajes: { c: '#9fdcff', lid: '#7cc8f2', rib: '#e3263b', icon: '#e3263b' },

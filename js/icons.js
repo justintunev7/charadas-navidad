@@ -2,7 +2,6 @@
 const P = {
   // categories
   nacimiento: '<path d="M12 2.8l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6-4.5-4.2 6.1-.7z"/>',
-  tradiciones: '<path d="M6.5 21h11"/><rect x="8.5" y="10.5" width="7" height="10.5" rx="1.5"/><path d="M12 10.5V8.6"/><path d="M12 2.6c2 2.1 2.6 3.6 0 6-2.6-2.4-2-3.9 0-6z"/>',
   comida: '<path d="M4 11h13v3a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 12h1.5a2.5 2.5 0 0 1 0 5H16"/><path d="M8 4.5c-.8 1.2.8 2-.1 3.4M12 4.5c-.8 1.2.8 2-.1 3.4"/>',
   villancicos: '<path d="M9 18V5.5l10-2V16"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/><path d="M9 9.5l10-2"/>',
   personajes: '<path d="M3.5 18.5h15.5a1.5 1.5 0 0 1 0 3H3.5a1.5 1.5 0 0 1 0-3z"/><path d="M5 18.5C6 11 9 5 14 4.5c3 0 4.5 2.5 5 6"/><circle cx="19.6" cy="12.6" r="2"/>',
