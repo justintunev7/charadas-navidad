@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="45%" r="65%"><stop offset="0" stop-color="#1b6b4a"/><stop offset="1" stop-color="#0b3d2c"/></radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#g)"/>
+  <!-- gift box -->
+  <rect x="136" y="236" width="240" height="176" rx="18" fill="#e3263b"/>
+  <rect x="136" y="380" width="240" height="32" rx="14" fill="#a3122a" opacity=".45"/>
+  <rect x="122" y="196" width="268" height="58" rx="16" fill="#c41a30"/>
+  <rect x="236" y="196" width="40" height="216" fill="#ffc93c"/>
+  <!-- bow -->
+  <path d="M256 198c-24-52-84-70-90-36s58 44 90 36zM256 198c24-52 84-70 90-36s-58 44-90 36z" fill="#ffc93c" stroke="#b9820f" stroke-width="6"/>
+  <circle cx="256" cy="196" r="20" fill="#ffc93c" stroke="#b9820f" stroke-width="6"/>
+  <!-- santa hat on the lid corner -->
+  <g transform="translate(300 96) rotate(18)">
+    <path d="M10 112C18 58 52 18 100 22c18 2 28 20 28 40-9-14-21-18-32-14-19 7-28 34-33 64z" fill="#e3263b" stroke="#a3122a" stroke-width="6"/>
+    <rect x="0" y="104" width="84" height="28" rx="14" fill="#fffaf0"/>
+    <circle cx="128" cy="66" r="17" fill="#fffaf0"/>
+  </g>
+  <!-- question mark tag -->
+  <circle cx="256" cy="318" r="46" fill="#fffaf0"/>
+  <text x="256" y="342" text-anchor="middle" font-family="Arial Rounded MT Bold, Arial, sans-serif" font-weight="900" font-size="70" fill="#a3122a">?</text>
+</svg>
