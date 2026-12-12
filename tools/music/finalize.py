@@ -2,7 +2,7 @@
 
 Run with the hagale-pues verification venv (numpy, soundfile, librosa, mlx-whisper, transformers):
   G=/Users/jhendrickson/Code/Personal/hagale-pues/experiments/music
-  HF_HOME=$G/.hf $G/verify/.venv/bin/python tools/music/finalize.py [--analyze-only]
+  HF_HOME=$G/.hf $G/verify/.venv/bin/python tools/music/finalize.py [--analyze-only] [--jobs jobs_xl.json --out tools/music/xl]
 
 Steps:
 1. Analyze every raw take $G/raw/charadas_<track>_s<seed>.wav: tempo (librosa), Whisper text and
@@ -27,14 +27,20 @@ import soundfile as sf
 G = Path("/Users/jhendrickson/Code/Personal/hagale-pues/experiments/music")
 RAW = G / "raw"
 REPO = Path(__file__).resolve().parents[2]
-OUT = REPO / "audio"
-CACHE = Path(__file__).with_name("analysis.json")
-JOBS = json.loads(Path(__file__).with_name("jobs.json").read_text())
+def _arg(flag, default):
+    return sys.argv[sys.argv.index(flag) + 1] if flag in sys.argv else default
+
+
+JOBS_FILE = Path(__file__).with_name(_arg("--jobs", "jobs.json"))
+OUT = (REPO / _arg("--out", "audio")).resolve()
+CACHE = Path(__file__).with_name("analysis.json" if JOBS_FILE.name == "jobs.json" else f"analysis_{JOBS_FILE.stem}.json")
+JOBS = json.loads(JOBS_FILE.read_text())
+PREFIX = JOBS[0]["name"].rsplit("_", 1)[0] + "_"  # charadas_ or charadas_xl_
 
 TRACKS = {  # track -> (job name, loop?, playback gain)
-    "menu": ("charadas_menu", True, 0.7),
-    "juego": ("charadas_juego", True, 0.35),
-    "fiesta": ("charadas_fiesta", False, 0.9),
+    "menu": (PREFIX + "menu", True, 0.7),
+    "juego": (PREFIX + "juego", True, 0.35),
+    "fiesta": (PREFIX + "fiesta", False, 0.9),
 }
 PICKS = {}  # e.g. {"menu": 3} to force seed 3 after a listening pass
 LOOP_BARS = 16
