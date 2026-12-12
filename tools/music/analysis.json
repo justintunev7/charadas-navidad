@@ -1,0 +1,170 @@
+{
+ "charadas_menu_s1": {
+  "tempo_ratio": 1.0002,
+  "whisper": {
+   "text": "Froth swass All right.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.01,
+   "Speech": 0.071,
+   "Music": 0.858
+  },
+  "clip_samples": 0
+ },
+ "charadas_menu_s2": {
+  "tempo_ratio": 1.0001,
+  "whisper": {
+   "text": "100 years old 100 years old 100 years old 100 years old 100 years old 100 years old 100 years old 100 years old Thank you. Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.008,
+   "Speech": 0.145,
+   "Music": 0.765
+  },
+  "clip_samples": 0
+ },
+ "charadas_menu_s3": {
+  "tempo_ratio": 0.9998,
+  "whisper": {
+   "text": "Thank you. Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.012,
+   "Speech": 0.015,
+   "Music": 0.896
+  },
+  "clip_samples": 0
+ },
+ "charadas_menu_s4": {
+  "tempo_ratio": 1.0001,
+  "whisper": {
+   "text": "Hey look at this video, people like this video. Let's see what's now I'm looking for. Let's see what's being done. How about this video? Hey there I'm gonna let's see what's doing. Let's go. You",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.014,
+   "Speech": 0.271,
+   "Music": 0.871
+  },
+  "clip_samples": 0
+ },
+ "charadas_juego_s1": {
+  "tempo_ratio": 0.9999,
+  "whisper": {
+   "text": "Субтитры создавал DimaTorzok Субтитры сделал DimaTorzok",
+   "lang": "ru",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.002,
+   "Speech": 0.017,
+   "Music": 0.899
+  },
+  "clip_samples": 0
+ },
+ "charadas_juego_s2": {
+  "tempo_ratio": 1.0,
+  "whisper": {
+   "text": "0 0 0 0 0 0 0 Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.004,
+   "Speech": 0.009,
+   "Music": 0.826
+  },
+  "clip_samples": 0
+ },
+ "charadas_juego_s3": {
+  "tempo_ratio": 1.0,
+  "whisper": {
+   "text": "Thank you. Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.004,
+   "Speech": 0.036,
+   "Music": 0.869
+  },
+  "clip_samples": 0
+ },
+ "charadas_juego_s4": {
+  "tempo_ratio": 1.0,
+  "whisper": {
+   "text": "Thank you. Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.004,
+   "Speech": 0.013,
+   "Music": 0.792
+  },
+  "clip_samples": 0
+ },
+ "charadas_fiesta_s1": {
+  "tempo_ratio": 1.0009,
+  "whisper": {
+   "text": "Thank you.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.007,
+   "Speech": 0.111,
+   "Music": 0.611
+  },
+  "clip_samples": 0
+ },
+ "charadas_fiesta_s2": {
+  "tempo_ratio": 0.998,
+  "whisper": {
+   "text": "saying my but",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.002,
+   "Speech": 0.014,
+   "Music": 0.612
+  },
+  "clip_samples": 0
+ },
+ "charadas_fiesta_s3": {
+  "tempo_ratio": 0.9978,
+  "whisper": {
+   "text": "¡Suscríbete al canal!",
+   "lang": "es",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.001,
+   "Speech": 0.007,
+   "Music": 0.534
+  },
+  "clip_samples": 0
+ },
+ "charadas_fiesta_s4": {
+  "tempo_ratio": 0.9822,
+  "whisper": {
+   "text": "Yes, good morning.",
+   "lang": "en",
+   "no_speech": 0.0
+  },
+  "ast": {
+   "Singing": 0.001,
+   "Speech": 0.01,
+   "Music": 0.707
+  },
+  "clip_samples": 0
+ }
+}
