@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Charadas Navideñas</title>
+</head>
+<body>
+  <section id="sonidos" hidden></section>
+  <script type="module">
+    import { createAudio } from './js/audio.js';
+    import { showBoard } from './js/board.js';
+    const audio = createAudio();
+    window.__charadas = { audio };
+    if (new URLSearchParams(location.search).has('sonidos')) showBoard(document.getElementById('sonidos'), audio);
+  </script>
+</body>
+</html>
