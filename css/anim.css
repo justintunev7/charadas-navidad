@@ -1,0 +1,47 @@
+/* Keyframes and idle motion. Reduced motion turns idle and decorative motion off. */
+@keyframes twinkle { 0%, 100% { opacity: 1; filter: brightness(1.15); } 50% { opacity: .35; filter: brightness(.7); } }
+@keyframes fall { to { transform: translate3d(var(--drift, 20px), 110vh, 0); } }
+@keyframes wobble { 0%, 100% { transform: rotate(-2deg) scale(1); } 50% { transform: rotate(2deg) scale(1.03); } }
+@keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -6px; } }
+@keyframes hat { 0%, 100% { transform: rotate(-16deg); } 50% { transform: rotate(-6deg) translateY(-3px); } }
+@keyframes stripes { to { background-position: 28.28px 0; } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.12); } }
+@keyframes tremble { 0%, 100% { translate: 0 0; } 25% { translate: -2px 1px; } 75% { translate: 2px -1px; } }
+@keyframes rock { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-90deg); } }
+@keyframes lid-pop { to { transform: translateY(-70%) rotate(-24deg); } }
+@keyframes cue { 0% { transform: scale(2.6); opacity: 0; } 55% { transform: scale(.92); opacity: 1; } 75% { transform: scale(1.04); } 100% { transform: scale(1); } }
+@keyframes ring { from { transform: scale(.4); opacity: .9; } to { transform: scale(1.5); opacity: 0; } }
+@keyframes slam { 0% { transform: scale(3) rotate(-10deg); opacity: 0; } 60% { transform: scale(.9) rotate(3deg); opacity: 1; } 100% { transform: scale(1) rotate(-2deg); } }
+@keyframes flash-in { from { transform: scale(.5) rotate(-6deg); opacity: 0; } to { transform: scale(1) rotate(0); opacity: 1; } }
+@keyframes word-in { from { transform: scale(.82); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes swoosh-up { to { transform: translateY(-120%) rotate(-6deg); opacity: 0; } }
+@keyframes swoosh-side { to { transform: translateX(120%) rotate(14deg); opacity: 0; } }
+
+.bulb { animation: twinkle var(--tw, 1.6s) ease-in-out infinite; animation-delay: var(--td, 0s); }
+.flake { animation: fall var(--dur, 10s) linear infinite; animation-delay: var(--delay, 0s); }
+.logo { animation: wobble 3.2s ease-in-out infinite; }
+.santa-hat { animation: hat 2.4s ease-in-out infinite; transform-origin: 20% 90%; }
+#btn-jugar { animation: pulse 1.8s ease-in-out infinite; }
+#btn-jugar:active { animation: none; }
+.gift { animation: bob 2.6s ease-in-out infinite; animation-delay: calc(var(--i, 0) * -.37s); }
+.gift.opening { animation: tremble .12s linear 3; }
+.gift.opening .gift-lid { animation: lid-pop .38s var(--spring) .2s forwards; }
+.timer-fill { animation: stripes .9s linear infinite; }
+#juego.urgent .timer { animation: tremble .18s linear infinite; }
+#juego.urgent .time-text { animation: pulse .5s ease-in-out infinite; }
+.rotate-icon .icon { animation: rock 1.6s var(--out) infinite; }
+.countdown .num { animation: cue .7s var(--out) both; }
+.countdown .ring { animation: ring .7s var(--out) both; }
+.timeup:not([hidden]) span { animation: slam .55s var(--spring) both; }
+.flash:not([hidden]) #flash-text { animation: flash-in .32s var(--spring) both; }
+.word.enter { animation: word-in .24s var(--out) both; }
+.word-card.out-ok { animation: swoosh-up .3s ease-in forwards; }
+.word-card.out-pass { animation: swoosh-side .3s ease-in forwards; }
+
+@media (prefers-reduced-motion: reduce) {
+  .bulb, .flake, .logo, .santa-hat, #btn-jugar, .gift, .timer-fill, #juego.urgent .timer, #juego.urgent .time-text,
+  .rotate-icon .icon, .gift.opening, .word-card.out-ok, .word-card.out-pass { animation: none !important; }
+  #snow { display: none; }
+  .countdown .num, .timeup:not([hidden]) span, .flash:not([hidden]) #flash-text, .word.enter, .gift.opening .gift-lid { animation-name: fade-in !important; animation-duration: .2s !important; }
+}
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }

@@ -4,15 +4,120 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Charadas Navideñas</title>
+  <meta name="description" content="Charadas de Navidad para jugar en familia.">
+  <link rel="preload" href="fonts/lilita-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/anim.css">
 </head>
 <body>
-  <section id="sonidos" hidden></section>
-  <script type="module">
-    import { createAudio } from './js/audio.js';
-    import { showBoard } from './js/board.js';
-    const audio = createAudio();
-    window.__charadas = { audio };
-    if (new URLSearchParams(location.search).has('sonidos')) showBoard(document.getElementById('sonidos'), audio);
-  </script>
+  <div id="snow" aria-hidden="true"></div>
+
+  <main>
+    <!-- Inicio -->
+    <section id="inicio" class="screen active" aria-labelledby="logo">
+      <div class="lights" aria-hidden="true"></div>
+      <div class="inicio-body">
+        <h1 id="logo" class="logo">
+          <span class="logo-top"><span class="hat-c">C<svg class="santa-hat" viewBox="0 0 64 56" aria-hidden="true"><path d="M6 44C10 22 24 6 44 8c8 1 12 9 12 17-4-6-9-8-14-6-8 3-12 14-14 25z" fill="#e3263b"/><path d="M6 44C10 22 24 6 44 8c8 1 12 9 12 17-4-6-9-8-14-6-8 3-12 14-14 25z" fill="none" stroke="#a3122a" stroke-width="2.5"/><rect x="2" y="40" width="34" height="12" rx="6" fill="#fffaf0"/><circle cx="56" cy="28" r="7" fill="#fffaf0"/></svg></span>haradas</span>
+          <span class="logo-banner">Navideñas</span>
+        </h1>
+        <button id="btn-jugar" class="btn btn-big btn-red" type="button">¡Jugar!</button>
+        <p class="howto">Pon el teléfono en tu frente. Tu equipo te da pistas.<br>
+          Inclina <b>hacia abajo</b> si aciertas, <b>hacia arriba</b> para pasar.</p>
+        <p id="ios-tip" class="tip" hidden>Para pantalla completa: toca <b>Compartir</b> → <b>Agregar a inicio</b>.</p>
+      </div>
+      <p class="credit">Música creada con IA (ACE-Step).</p>
+    </section>
+
+    <!-- Categorías -->
+    <section id="categorias" class="screen" aria-labelledby="cat-title">
+      <div class="lights" aria-hidden="true"></div>
+      <header class="cat-head">
+        <h2 id="cat-title">Elige una categoría</h2>
+        <div class="toggles">
+          <button id="tg-music" class="btn-round" type="button" aria-pressed="true" aria-label="Música"></button>
+          <button id="tg-sfx" class="btn-round" type="button" aria-pressed="true" aria-label="Efectos de sonido"></button>
+        </div>
+      </header>
+      <div class="durations" role="radiogroup" aria-label="Tiempo por ronda">
+        <span class="dur-label">Tiempo</span>
+        <button class="pill" type="button" role="radio" data-sec="30">30 s</button>
+        <button class="pill" type="button" role="radio" data-sec="60">60 s</button>
+        <button class="pill" type="button" role="radio" data-sec="90">90 s</button>
+        <button class="pill" type="button" role="radio" data-sec="120">120 s</button>
+      </div>
+      <div id="cards" class="cards"></div>
+    </section>
+
+    <!-- Preparación -->
+    <section id="preparacion" class="screen" aria-live="polite">
+      <div class="prep-body">
+        <p id="prep-cat" class="chip"></p>
+        <div id="prep-rotate" class="prep-msg" hidden>
+          <span class="rotate-icon"></span>
+          <h2>Gira el teléfono</h2>
+          <p>Ponlo de lado, con la pantalla hacia tu equipo.</p>
+        </div>
+        <div id="prep-ready" class="prep-msg" hidden>
+          <h2 id="prep-title">¡Ponte el teléfono en la frente!</h2>
+          <p id="prep-sub">Pantalla hacia tu equipo.</p>
+        </div>
+        <div id="countdown" class="countdown" aria-hidden="true"></div>
+      </div>
+      <p id="nomotion" class="toast" hidden>No se detectó el movimiento — usa los botones.</p>
+    </section>
+
+    <!-- Juego -->
+    <section id="juego" class="screen">
+      <div class="timer" aria-hidden="true"><div id="timer-fill" class="timer-fill"></div></div>
+      <header class="game-head">
+        <button id="btn-pause" class="btn-round btn-pause" type="button" aria-label="Pausa"></button>
+        <span id="game-cat" class="chip"></span>
+        <span id="time-text" class="time-text" role="timer"></span>
+        <span id="score" class="score-badge" aria-label="Puntos">0</span>
+      </header>
+      <div class="word-wrap">
+        <div id="word-card" class="word-card"><p id="word" class="word"></p></div>
+      </div>
+      <p id="tilt-hint" class="tilt-hint">Abajo: <b>¡correcto!</b> · Arriba: <b>pasar</b></p>
+      <div id="game-buttons" class="game-buttons" hidden>
+        <button id="btn-pass" class="btn btn-big btn-red" type="button"></button>
+        <button id="btn-ok" class="btn btn-big btn-green" type="button"></button>
+      </div>
+      <div id="timeup" class="timeup" hidden><span>¡Tiempo!</span></div>
+    </section>
+
+    <!-- Resultados -->
+    <section id="resultados" class="screen" aria-labelledby="res-title">
+      <canvas id="confetti" aria-hidden="true"></canvas>
+      <div class="res-body">
+        <div class="res-main">
+          <div class="res-score"><span id="res-num">0</span><small>aciertos</small></div>
+          <div id="res-stars" class="res-stars" aria-hidden="true"></div>
+          <h2 id="res-title" class="res-title"></h2>
+          <div class="res-actions">
+            <button id="btn-again" class="btn btn-red" type="button">Otra ronda</button>
+            <button id="btn-cats" class="btn btn-green" type="button">Categorías</button>
+          </div>
+        </div>
+        <ul id="res-list" class="res-list" aria-label="Palabras de la ronda"></ul>
+      </div>
+    </section>
+
+    <section id="sonidos" class="screen" hidden></section>
+  </main>
+
+  <div id="flash" class="flash" hidden><span id="flash-text"></span></div>
+  <div id="pausa" class="overlay" hidden role="dialog" aria-modal="true" aria-labelledby="pausa-title">
+    <div class="overlay-card">
+      <h2 id="pausa-title">Pausa</h2>
+      <p id="pausa-msg"></p>
+      <button id="btn-resume" class="btn btn-green" type="button">Continuar</button>
+      <button id="btn-end" class="btn btn-ghost" type="button">Terminar ronda</button>
+    </div>
+  </div>
+  <div id="fx" aria-hidden="true"></div>
+
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
