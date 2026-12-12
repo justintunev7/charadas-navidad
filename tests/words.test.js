@@ -15,7 +15,7 @@ test('categories are in the planned order', () => {
 
 for (const c of CATEGORIES) {
   test(`category ${c.id} has enough clean, unique words`, () => {
-    const min = c.id === 'villancicos' ? 30 : 40;
+    const min = c.id === 'villancicos' ? 15 : 30;
     assert.ok(c.words.length >= min, `${c.id}: ${c.words.length} < ${min}`);
     for (const w of c.words) {
       assert.equal(typeof w, 'string');
@@ -33,6 +33,12 @@ for (const c of CATEGORIES) {
     assert.ok(c.name && c.emoji && c.description);
   });
 }
+
+test('no word refers to alcohol (game is for kids)', () => {
+  const bad = /sabajon|sidra|\bron\b|brind|parranda|aguardiente|vino\b|cerveza/;
+  const hits = CATEGORIES.flatMap((c) => c.words).filter((w) => bad.test(normalize(w)));
+  assert.deepEqual(hits, []);
+});
 
 test('MIX is the mezcla category', () => {
   assert.equal(MIX.id, 'mezcla');

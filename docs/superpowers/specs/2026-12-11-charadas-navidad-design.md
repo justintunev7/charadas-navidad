@@ -80,7 +80,7 @@ Mode choice: devices with `(pointer: coarse)` try tilt mode. Others use button m
 ## Word decks
 
 - Data in `js/words.js`: `export const CATEGORIES = [{ id, name, emoji, description, words: [string] }]`.
-- Each category has at least 40 words (villancicos at least 30), no duplicates in a category (case- and accent-insensitive).
+- Every word is solvable by an 8-year-old; no alcohol or adult topics (owner decision, 2026-12-11). Each category has at least 30 words (villancicos at least 15), no duplicates in a category (case- and accent-insensitive).
 - Draw: random unused word for the category. Used words (shown, correct or pass) are saved in localStorage (`charadas.v1.used.<id>`), so they do not repeat in the party across reloads. When all are used, the used list is cleared and drawing restarts, but the last shown word is not drawn first.
 - "Mezcla": draws from all categories; the used word goes into the used list of its own category.
 - The deck logic is pure in `js/deck.js` with an injected storage object, for unit tests.
