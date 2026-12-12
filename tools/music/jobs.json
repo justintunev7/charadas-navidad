@@ -1,0 +1,32 @@
+[
+  {
+    "name": "charadas_menu",
+    "lyrics": "[Instrumental]",
+    "caption": "festive colombian december party music, tropical cumbia rhythm, sleigh bells, bright brass section, accordion, guacharaca, maracas, bright and happy christmas celebration, instrumental, no vocals",
+    "bpm": 100,
+    "keyscale": "G major",
+    "timesignature": "4",
+    "duration": 60,
+    "seeds": [1, 2, 3, 4]
+  },
+  {
+    "name": "charadas_juego",
+    "lyrics": "[Instrumental]",
+    "caption": "playful upbeat game show christmas music, fast sleigh bells, pizzicato strings, glockenspiel, bouncy bass, cheerful and energetic, instrumental, no vocals",
+    "bpm": 140,
+    "keyscale": "C major",
+    "timesignature": "4",
+    "duration": 45,
+    "seeds": [1, 2, 3, 4]
+  },
+  {
+    "name": "charadas_fiesta",
+    "lyrics": "[Instrumental]",
+    "caption": "triumphant festive christmas brass fanfare, sleigh bells, glockenspiel, timpani roll, short celebratory ending, instrumental, no vocals",
+    "bpm": 120,
+    "keyscale": "D major",
+    "timesignature": "4",
+    "duration": 15,
+    "seeds": [1, 2, 3, 4]
+  }
+]
