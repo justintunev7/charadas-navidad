@@ -62,6 +62,7 @@ const state = {
   lastValid: 0,
   listening: false,
   prepToken: 0,
+  resultsToken: 0,
   lastSecond: null,
   loading: null,
 };
@@ -351,6 +352,8 @@ async function endRound() {
 }
 
 async function showResults({ score, results }) {
+  const token = ++state.resultsToken;
+  const live = () => token === state.resultsToken && state.screen === 'resultados';
   show('resultados');
   audio.playMusic('fiesta', 100);
   const num = $('res-num');
@@ -363,11 +366,13 @@ async function showResults({ score, results }) {
   fireConfetti($('confetti'));
   audio.sfx('confetti');
   await wait(300);
+  if (!live()) return;
   const step = Math.max(40, Math.min(120, 1500 / Math.max(1, score)));
   for (let i = 1; i <= score; i++) {
     num.textContent = String(i);
     audio.sfx('countUp', { step: i });
     await wait(step);
+    if (!live()) return;
   }
   pop($('res-num').parentElement);
   const starEls = $('res-stars').querySelectorAll('.icon');
@@ -376,6 +381,7 @@ async function showResults({ score, results }) {
     pop(starEls[i]);
     audio.sfx('star');
     await wait(260);
+    if (!live()) return;
   }
   $('res-title').textContent = title;
   pop($('res-title'));
