@@ -9,7 +9,7 @@ export const CATEGORIES = [
     words: [
       'María', 'José', 'el Niño Jesús', 'Belén', 'el pesebre',
       'el ángel Gabriel', 'los pastores', 'los Reyes Magos',
-      'la estrella de Belén', 'el oro',
+      'la estrella de Belén', 'el oro', 'el incienso',
       'Juan el Bautista', 'el burro', 'el buey', 'las ovejas',
       'el coro de ángeles',
       'los pañales',
