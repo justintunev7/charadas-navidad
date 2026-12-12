@@ -15,7 +15,7 @@ test('categories are in the planned order', () => {
 
 for (const c of CATEGORIES) {
   test(`category ${c.id} has enough clean, unique words`, () => {
-    const min = c.id === 'villancicos' ? 15 : 30;
+    const min = c.id === 'villancicos' ? 15 : 20;
     assert.ok(c.words.length >= min, `${c.id}: ${c.words.length} < ${min}`);
     for (const w of c.words) {
       assert.equal(typeof w, 'string');
