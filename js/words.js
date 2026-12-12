@@ -46,7 +46,8 @@ export const CATEGORIES = [
       'Blanca Navidad', 'Rodolfo el reno', 'Santa Claus llegó a la ciudad',
       'Ángeles cantando están',
       'Arre, borriquito', 'Antón, tiruriruriru',
-      'Navidad, Navidad',
+      'Navidad, Navidad', 'Frosty, el muñeco de nieve', 'Jingle Bells',
+      'Te deseamos feliz Navidad',
     ],
   },
   {
